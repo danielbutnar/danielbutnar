@@ -22,15 +22,13 @@ I'm learning backend development the slow way: building small things, breaking t
 
 ### Languages
 
-German and Romanian natively, English fluently. I did my baccalaureate in the German stream at Colegiul Național Johannes Honterus, and I now study engineering in German.
-
+German and Romanian natively, English fluently. 
 ---
 
 ### Outside of code
 
 Since 2023 I've taken part in over 20 international Erasmus+ projects across Europe, as a volunteer with Dar Development and Sănătate pentru Viață and through a range of other sending organisations. In May 2026 I was elected Vice President of Aim With Us, a Romanian NGO, where the work is partner organisations, logistics, participants, and 80+ page grant applications in English. Most of what I know about deadlines and documentation I learned there rather than at a keyboard.
 
-I also volunteer with Hospice Casa Speranței, sitting with people in palliative care.
 
 ---
 
@@ -38,4 +36,4 @@ I also volunteer with Hospice Casa Speranței, sitting with people in palliative
 
 [daniel.butnar@gmail.com](mailto:daniel.butnar@gmail.com) · [LinkedIn](https://www.linkedin.com/in/danielbutnar)
 
-Currently looking for a German-language customer or technical support role, remote, while I finish my degree.
+

@@ -1,0 +1,30 @@
+name: Shortwave banner
+# Redraws shortwave.svg from the current list of public repos, so new public
+# repos get a station and removed or private ones lose theirs.
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    paths: [".github/scripts/shortwave-banner.mjs"]
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node .github/scripts/shortwave-banner.mjs shortwave.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if changed
+        run: |
+          git diff --quiet shortwave.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add shortwave.svg
+          git commit -m "Shortwave banner: sync stations with public repos"
+          git push

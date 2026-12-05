@@ -1,8 +1,12 @@
+<a href="https://danielbutnar.github.io/shortwave/"><img src="shortwave.svg" alt="Daniel Butnar on a shortwave waterfall: every project is a station. Tune in." width="100%"></a>
+
 ### Hi, I'm Daniel
 
 Engineering student at Politehnica University of Bucharest — Electronics, Telecommunications and Information Technology, taught in German. Before that, Computer Science coursework at Transilvania University in Brașov.
 
 I'm learning backend development the slow way: building small things, breaking them, and writing down what broke. Java is where I started.
+
+**[Tune in to my profile as a shortwave receiver →](https://danielbutnar.github.io/shortwave/)** Every project is a station; the text is only as clear as the signal.
 
 ---
 

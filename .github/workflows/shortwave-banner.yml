@@ -3,7 +3,7 @@ name: Shortwave banner
 # repos get a station and removed or private ones lose theirs.
 on:
   schedule:
-    - cron: "17 4 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
   push:
     paths: [".github/scripts/shortwave-banner.mjs"]
